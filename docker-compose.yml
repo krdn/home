@@ -5,8 +5,9 @@ services:
       dockerfile: Dockerfile
     container_name: krdn-home
     restart: unless-stopped
+    mem_limit: 512m
     ports:
-      - "3100:3100"
+      - "127.0.0.1:3100:3100"
     environment:
       - NODE_ENV=production
       - PORT=3100
